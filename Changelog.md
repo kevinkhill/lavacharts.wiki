@@ -1,5 +1,3 @@
-Changelog
----------
  - 2.3.0
    - Added jsapi() method for manual script placement.
 
