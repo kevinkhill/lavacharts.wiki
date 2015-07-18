@@ -9,16 +9,20 @@
   - Added Dashboards
     - ChartWrappers
     - ControlWrappers
+    - Bindings
+      - OneToOne
+      - ManyToOne
+      - OneToMany
+      - ManyToMany
     - Added filters for Dashboard ControlWrappers
-     - Category
-     - ChartRange
-     - DateRange
-     - NumberRange
-     - String
+      - String
+      - Category
+      - ChartRange
+      - DateRange
+      - NumberRange
   - Added support for csv file read/write and collection parsing into DataTables
     - Add the separate package to composer "khill/datatableplus":"dev-master"
-    - Lavacharts will seamlessly create DataTablePlus if autoloaded by composer
-  - Added Material Charts (WIP)
+    - Lavacharts will seamlessly create a DataTablePlus if autoloaded by composer
   - lava.js has been refactored:
     - lava.get() replaced with:
       - getChart(label, callback) -> callback(Google chartObj, Lava chartObj)
@@ -31,6 +35,12 @@
          - dashboard, control bindings, chart wrapper, data, options, etc...
     - lava.ready() used to wrap other lava.js interaction.
       - Called after all of the google jsapi is loaded and the charts are rendered.
+
+- 2.5.7
+  - Clearing up bugs with AJAX chart loading 
+
+- 2.5.6
+  - Preventing formats from clearing on AJAX chart loading
 
 - 2.5.5
   - Fixed bug with Laravel 5 blade template extensions
