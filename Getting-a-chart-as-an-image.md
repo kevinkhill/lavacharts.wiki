@@ -6,11 +6,11 @@ $lava = new Khill\Lavacharts\Lavacharts;
 
 $lava->LineChart('MyChart')
      ->datatable($myDataTable)
-     ->setOptions(
+     ->setOptions([
          'events' => [
              $lava->Ready('getImageCallback')
          ]
-     );
+     ]);
 ```
 
 and then include the callback function in your view:
