@@ -1,4 +1,4 @@
-You can use the $lava->Ready event in combination with google's getChartURI() method, to retrieve the imgae URI of the chart.
+You can use the $lava->Ready event in combination with google's getChartURI() method, to retrieve the image URI of the chart.
 
 When building your chart, include the Ready event as such (you can change the callback name):
 ```
@@ -18,6 +18,7 @@ and then include the callback function in your view:
 <script type="text/javascript">
     function getImage (event, chart) {
         console.log(chart.getImageURI());
+        // This will return in the form of "data:image/png;base64,iVBORw0KGgoAAAAUA..."
     }
 </script>
 ```
