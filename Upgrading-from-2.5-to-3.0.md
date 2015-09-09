@@ -34,7 +34,7 @@ Again, with the effort of minimal typing to create your charts, ConfigObjects ar
 ```
    $data = Lava::DataTable();
 
-   Lava::LineChart('StockPrices')->datatable($data)->setOptions([
+   Lava::LineChart('StockPrices', $data, [
         'titleTextStyle' => [
             'fontName' => 'Arial',
             'fontColor' => 'blue'
