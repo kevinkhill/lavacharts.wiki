@@ -7,13 +7,19 @@ In an effort to keep chart creation terse, the chart constructor has been extend
 ```
     $data = Lava::DataTable();
 
-    Lava::LineChart('StockPrices')->datatable($data)->setOptions(array('title'=>'Github Stock Price'));
+    Lava::LineChart('StockPrices')
+        ->datatable($data)
+        ->setOptions(array(
+            'title' => 'Github Stock Price'
+        ));
 ```
 #### New 3.x syntax:
 ```
     $data = Lava::DataTable();
 
-    Lava::LineChart('StockPrices', $data, ['title'=>'Github Stock Price']);
+    Lava::LineChart('StockPrices', $data, [
+        'title' => 'Github Stock Price'
+    ]);
 ```
 
 ## Config Objects / Customizing
@@ -27,7 +33,10 @@ Again, with the effort of minimal typing to create your charts, ConfigObjects ar
         'titleTextStyle' => Lava::TextStyle(array(
             'fontName' => 'Arial',
             'fontColor' => 'blue'
-        ))
+        )),
+        'legend' => Lava::Legend(array(
+            'position' => 'top'
+        )) 
     ));
 ```
 #### New 3.x syntax:
@@ -38,6 +47,9 @@ Again, with the effort of minimal typing to create your charts, ConfigObjects ar
         'titleTextStyle' => [
             'fontName' => 'Arial',
             'fontColor' => 'blue'
+        ],
+        'legend' => [
+            'position' => 'top'
         ]
     ]);
 ```
