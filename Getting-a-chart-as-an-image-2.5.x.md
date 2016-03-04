@@ -16,7 +16,7 @@ $lava->LineChart('MyChart')
 and then include the callback function in your view:
 ```
 <script type="text/javascript">
-    function getImage (event, chart) {
+    function getImageCallback (event, chart) {
         console.log(chart.getImageURI());
         // This will return in the form of "data:image/png;base64,iVBORw0KGgoAAAAUA..."
     }
