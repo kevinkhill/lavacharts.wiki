@@ -5,9 +5,9 @@ In an effort to keep chart creation terse, the chart constructor has been extend
 
 #### Old 2.x syntax:
 ```
-    $data = Lava::DataTable();
+    $data = $lava->DataTable();
 
-    Lava::LineChart('StockPrices')
+    $lava->LineChart('StockPrices')
         ->datatable($data)
         ->setOptions(array(
             'title' => 'Github Stock Price'
@@ -15,9 +15,9 @@ In an effort to keep chart creation terse, the chart constructor has been extend
 ```
 #### New 3.x syntax:
 ```
-    $data = Lava::DataTable();
+    $data = $lava->DataTable();
 
-    Lava::LineChart('StockPrices', $data, [
+    $lava->LineChart('StockPrices', $data, [
         'title' => 'Github Stock Price'
     ]);
 ```
@@ -27,23 +27,23 @@ Again, with the effort of minimal typing to create your charts, ConfigObjects ar
 
 #### Old 2.x syntax:
 ```
-    $data = Lava::DataTable();
+    $data = $lava->DataTable();
 
-    Lava::LineChart('StockPrices')->datatable($data)->setOptions(array(
-        'titleTextStyle' => Lava::TextStyle(array(
+    $lava->LineChart('StockPrices')->datatable($data)->setOptions(array(
+        'titleTextStyle' => $lava->TextStyle(array(
             'fontName' => 'Arial',
             'fontColor' => 'blue'
         )),
-        'legend' => Lava::Legend(array(
+        'legend' => $lava->Legend(array(
             'position' => 'top'
         )) 
     ));
 ```
 #### New 3.x syntax:
 ```
-   $data = Lava::DataTable();
+   $data = $lava->DataTable();
 
-   Lava::LineChart('StockPrices', $data, [
+   $lava->LineChart('StockPrices', $data, [
         'titleTextStyle' => [
             'fontName' => 'Arial',
             'fontColor' => 'blue'
