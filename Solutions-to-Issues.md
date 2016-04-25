@@ -1,0 +1,1 @@
+ #131 [Unknown number of columns](https://github.com/kevinkhill/lavacharts/issues/131) | [Solution](https://gist.github.com/kevinkhill/f625251114092a53c3c20d8f977e194c)
