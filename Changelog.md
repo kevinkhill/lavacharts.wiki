@@ -1,49 +1,67 @@
+- 3.0.5
+  - Fixing bug in Blade template exension.
+
+- 3.0.4
+  - Fixing bug where TreeMap was not in list of chartClasses
+
+- 3.0.3
+  - Events bugfix
+
+- 3.0.2
+  - Blade template extension bug fixes
+  - Combining the ```customize``` method into the constructor to provide
+    restriction free option setting without the extra method call.
+
+- 3.0.1
+  - Bug fixes
+
 - 3.0.0
   - Dropping support for PHP 5.3
     - Minimum version PHP 5.4+
-  - Assign DataTable to chart via constructor.
+  - Added Dashboards
+      - ChartWrappers
+      - ControlWrappers
+      - Added filters for Dashboard ControlWrappers
+       - Category
+       - ChartRange
+       - DateRange
+       - NumberRange
+       - String
+  - Chart Improvements
+    - Assign DataTable and options via constructor.
+    - Refactored all ConfigObject creation into the classes, no more manually instantiation.
+    - Removed Event classes in favor of associative array definitions of events.
+  - DataTable Improvements
+    - Added support for csv file read/write and Laravel collection parsing into DataTables,
+      just add the separate package to composer "khill/datatableplus":"dev-master".
+      DataTablePlus extends the DataTable to add the extra functions and Lavacharts will seamlessly
+      create DataTablePluses over DataTables if available via composer.
+  - Added ScatterChart & TableChart
   - Added Format#formatColumn method to format datatable columns.
-  -Added new formats.
+  - Added new formats.
    - ArrowFormat
    - BarFormat
-  - Added Dashboards
-    - ChartWrappers
-    - ControlWrappers
-    - Bindings
-      - OneToOne
-      - ManyToOne
-      - OneToMany
-      - ManyToMany
-    - Added filters for Dashboard ControlWrappers
-      - String
-      - Category
-      - ChartRange
-      - DateRange
-      - NumberRange
-  - Added support for csv file read/write and collection parsing into DataTables
-    - Add the separate package to composer "khill/datatableplus":"dev-master"
-    - Lavacharts will seamlessly create a DataTablePlus if autoloaded by composer
   - lava.js has been refactored:
     - lava.get() replaced with:
       - getChart(label, callback) -> callback(Google chartObj, Lava chartObj)
-        - Google chart object allows for using chart methods
-        - Lava chart object contains all relevent info about the chart
+        - Google chart object allows for using google's documented chart methods
+        - Lava chart object contains all relevant info about the chart
          - chart, data, options, formats etc...
       - getDashboard(label, callback) -> callback(Google dashboardObj, Lava dashboardObj)
-        - Google dashboard object allows for using dashboard methods
-        - Lava dashboard object contains all relevent info about the dashboard
+        - Google dashboard object allows for using google's documented dashboard methods
+        - Lava dashboard object contains all relevant info about the dashboard
          - dashboard, control bindings, chart wrapper, data, options, etc...
     - lava.ready() used to wrap other lava.js interaction.
       - Called after all of the google jsapi is loaded and the charts are rendered.
 
 - 2.5.7
-  - Clearing up bugs with AJAX chart loading 
+ - AJAX data loading bugfixes
 
 - 2.5.6
-  - Preventing formats from clearing on AJAX chart loading
+  - Fixes for AJAX chart loading
 
 - 2.5.5
-  - Fixed bug with Laravel 5 blade template extensions
+  - Blade extensions fix
 
 - 2.5.4
   - Fixed namespace bug
