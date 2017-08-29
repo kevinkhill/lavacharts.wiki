@@ -1,6 +1,6 @@
-You can use the $lava->Ready event in combination with google's getChartURI() method, to retrieve the image URI of the chart.
+You can use `ready` event in combination with Google's `getChartURI()` method, to retrieve the image URI of the chart.
 
-When building your chart, include the Ready event as such (you can change the callback name):
+When building your chart, include the `ready` event as such (you can change the callback name):
 ```
 $lava = new Khill\Lavacharts\Lavacharts;
 
