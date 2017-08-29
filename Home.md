@@ -1,4 +1,4 @@
-# Lavawiki
+# Lavachart Wiki
 
 This wiki will be used to answer common questions, inform users of changes, and help with solutions to common issues.
 
