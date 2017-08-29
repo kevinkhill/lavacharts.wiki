@@ -6,4 +6,4 @@ $lava->LineChart('MyChart', $myDataTable, [
 ```
 
 ### Note
-Not all charts support PNG output, so a browse through the chart classes, such as AreaCharts will show if they use \Khill\Lavacharts\Support\Traits\PngRenderableTrait
+Not all charts support PNG output, so a browse through the chart classes, [such as AreaCharts](https://github.com/kevinkhill/lavacharts/blob/3.1/src/Charts/AreaChart.php) will show if they `use \Khill\Lavacharts\Support\Traits\PngRenderableTrait`
