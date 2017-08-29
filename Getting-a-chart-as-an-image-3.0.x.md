@@ -2,8 +2,6 @@ You can use `ready` event in combination with Google's `getChartURI()` method, t
 
 When building your chart, include the `ready` event as such (you can change the callback name):
 ```
-$lava = new Khill\Lavacharts\Lavacharts;
-
 $lava->LineChart('MyChart', $myDataTable, [
     'events' => [
         'ready' => 'getImageCallback'
